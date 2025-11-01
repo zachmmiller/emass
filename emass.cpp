@@ -220,10 +220,10 @@ void print_pattern(Pattern & result, int digits)
 void calculate(Pattern & tmp, Pattern & result, FormMap & fm, 
 	       double limit, long charge)
 {
-  for(FormMap::iterator i = fm.begin(); i != fm.end(); i++) {
-    size_t atom_index = (*i).first;
+  for(FormMap::iterator it = fm.begin(); it != fm.end(); it++) {
+    size_t atom_index = (*it).first;
     SuperAtomList sal = sad[atom_index];
-    ulong n = (*i).second;
+    ulong n = (*it).second;
     ulong i = 0;
     while(n > 0) {
       size_t sz = sal.size();
